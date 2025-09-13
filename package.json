@@ -1,0 +1,13 @@
+{
+  "name": "youtube-downloader-adsense",
+  "version": "1.0.0",
+  "description": "YouTube Video Downloader with Google AdSense Integration",
+  "main": "public/index.html",
+  "scripts": {
+    "build": "echo 'No build step required'",
+    "start": "echo 'Static site - no start command needed'"
+  },
+  "keywords": ["youtube", "downloader", "adsense", "video"],
+  "author": "Your Name",
+  "license": "MIT"
+}
